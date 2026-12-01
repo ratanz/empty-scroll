@@ -246,7 +246,7 @@ export function EmptyScrollExperience() {
   return (
     <div
       className={`relative min-h-screen w-full overflow-x-clip transition-colors duration-350 ${
-        isLight ? "bg-[#eef2f8]" : "bg-[#020306]"
+        isLight ? "bg-[#eef2f8]" : "bg-[#010204]"
       }`}
     >
       {/* Calm atmospheric backdrop behind Liquid Glass surfaces */}
@@ -457,7 +457,7 @@ export function EmptyScrollExperience() {
             style={{
               opacity: cardSheen.active ? 1 : 0,
               background: `radial-gradient(240px circle at ${cardSheen.x}% ${cardSheen.y}%, ${
-                isLight ? "rgba(255,255,255,0.42)" : "rgba(255,255,255,0.075)"
+                isLight ? "rgba(255,255,255,0.42)" : "rgba(255,255,255,0.045)"
               }, transparent 68%)`,
             }}
           />

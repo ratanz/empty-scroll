@@ -69,18 +69,18 @@ export function Logo({ isScrolling = false, theme = "dark" }: LogoProps) {
             >
               <stop
                 offset="0%"
-                stopColor={isLight ? "#ffffff" : "#ffffff"}
-                stopOpacity={isLight ? "0.75" : "0.14"}
+                stopColor={isLight ? "#ffffff" : "#0b0e16"}
+                stopOpacity={isLight ? "0.75" : "0.85"}
               />
               <stop
                 offset="55%"
-                stopColor={isLight ? "#ffffff" : "#0b0f19"}
-                stopOpacity={isLight ? "0.35" : "0.35"}
+                stopColor={isLight ? "#ffffff" : "#04060b"}
+                stopOpacity={isLight ? "0.35" : "0.9"}
               />
               <stop
                 offset="100%"
-                stopColor={isLight ? "#e2e8f0" : "#8fb8f0"}
-                stopOpacity={isLight ? "0.55" : "0.1"}
+                stopColor={isLight ? "#e2e8f0" : "#0a0e18"}
+                stopOpacity={isLight ? "0.55" : "0.85"}
               />
             </linearGradient>
 

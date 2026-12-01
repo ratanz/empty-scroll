@@ -58,7 +58,7 @@ export function LiquidGlassButton({
         style={{
           opacity: sheen.active && !disabled ? 1 : 0,
           background: `radial-gradient(64px circle at ${sheen.x}% ${sheen.y}%, ${
-            isLight ? "rgba(255,255,255,0.75)" : "rgba(255,255,255,0.18)"
+            isLight ? "rgba(255,255,255,0.75)" : "rgba(255,255,255,0.11)"
           }, transparent 70%)`,
         }}
       />
